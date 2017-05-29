@@ -1,3 +1,5 @@
-# World HashMap
+# [World HashMap](#world-hashmap)
 
-# World Tile ListMap
+# [World Tile ListMap](#world-listmap)
+
+# [World Manipulation](#world-manipulation)
