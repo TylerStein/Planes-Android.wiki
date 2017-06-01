@@ -2,9 +2,9 @@
 ***
 ### Below should eventually contain links to pages outlining the whats-and-hows of various game bits!
 
-##For information on creating resource files, look here!
-* [Resource Manifest]()
-* [Resource Defenition Files]()
+### For information on creating resource files, look here!
+* [Resource Manifest](https://github.com/TylerStein/Planes-Android/wiki/Defenitions-Manifest)
+* [Resource Defenition Files](https://github.com/TylerStein/Planes-Android/wiki/Defenition-Properties)
 
 
 ### [Game / Engine]()
