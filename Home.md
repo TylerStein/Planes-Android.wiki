@@ -5,7 +5,7 @@
 ### For information on creating resource files, look here!
 * [Resource Manifest](https://github.com/TylerStein/Planes-Android/wiki/Defenitions-Manifest)
 * [Resource Defenition Files](https://github.com/TylerStein/Planes-Android/wiki/Defenition-Properties)
-
+* [Resource File Examples](https://github.com/TylerStein/Planes-Android/wiki/More-Examples)
 
 ### [Game / Engine]()
 * [World]()
