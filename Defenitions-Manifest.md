@@ -20,3 +20,5 @@ The manifest begins and ends the item definition list with the `<defs-items>` ta
 
 ### Chunk Defs
 Similar to Item definition , Chunk defs begin and end with a `<defs-chunks> tag. Each def file can define multiple chunks, but only needs to be listed once. To add a chunk def file, add a line with the `<chunkList>` tag and fill out the `file` attribute with a location relative to `main/assets/defs`.
+
+### Now that the manifest has been made, [fill it out with some item and chunk defenitions](https://github.com/TylerStein/Planes-Android/wiki/Defenition-Properties)
